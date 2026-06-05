@@ -1,0 +1,18 @@
+{
+  "name": "budget-plaid-backend",
+  "version": "1.0.0",
+  "description": "Backend that connects the Budget app to banks via Plaid (sandbox first)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "plaid": "latest"
+  }
+}

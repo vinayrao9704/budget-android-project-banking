@@ -1,0 +1,21 @@
+{
+  "name": "ledger-budget",
+  "version": "1.0.0",
+  "description": "Ledger — a monthly budget native Android app",
+  "private": true,
+  "scripts": {
+    "setup": "npm install && npx cap add android && npx cap sync",
+    "sync": "npx cap sync",
+    "open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/preferences": "^6.0.2",
+    "@capacitor/filesystem": "^6.0.1",
+    "@capacitor/share": "^6.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

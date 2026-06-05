@@ -1,0 +1,11 @@
+{
+  "appId": "com.ledger.budget",
+  "appName": "Ledger",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
